@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Factory — Eracom</title>
+  <meta name="description" content="Galerie des sites portfolio maquettés par les élèves designers de l'Eracom et développés en WordPress par la classe ID432.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141414'/%3E%3Crect x='7' y='7' width='8' height='8' fill='%23fff'/%3E%3Crect x='17' y='7' width='8' height='8' fill='%23fff'/%3E%3Crect x='7' y='17' width='8' height='8' fill='%23fff'/%3E%3Crect x='17' y='17' width='8' height='8' fill='%232b37d6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#galerie">Aller à la galerie</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Portfolio Factory</a>
+      <nav aria-label="Principal">
+        <a href="https://github.com/eracom-id432/portfolio-factory#ajouter-ton-projet">Ajouter un projet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="titre">
+      <h1 id="titre">Portfolio Factory</h1>
+      <p class="lead">Les sites portfolio maquettés par les élèves designers de l'Eracom, puis développés en WordPress par les élèves de la classe ID432. Clique sur une image pour visiter le site en ligne.</p>
+    </section>
+
+    <section id="galerie" class="wrap" aria-label="Galerie des projets">
+      <form class="filters" role="search" aria-label="Filtrer les projets" onsubmit="return false">
+        <fieldset class="field field-style">
+          <legend>Style</legend>
+          <div class="chips" id="filtre-style">
+            <button type="button" class="chip" data-style="" aria-pressed="true">Tous</button>
+            <button type="button" class="chip" data-style="portfolio" aria-pressed="false">Portfolio</button>
+            <button type="button" class="chip" data-style="galerie" aria-pressed="false">Galerie</button>
+            <button type="button" class="chip" data-style="presentation" aria-pressed="false">Présentation</button>
+            <button type="button" class="chip" data-style="autres" aria-pressed="false">Autres</button>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="filtre-annee">Année</label>
+          <select id="filtre-annee" class="select">
+            <option value="">Toutes</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filtre-tri">Trier par</label>
+          <select id="filtre-tri" class="select">
+            <option value="recent">Plus récents</option>
+            <option value="titre">Titre A → Z</option>
+            <option value="designer">Designer A → Z</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filtre-recherche">Rechercher</label>
+          <input id="filtre-recherche" class="input" type="search" placeholder="Nom, titre…" autocomplete="off" maxlength="80">
+        </div>
+      </form>
+
+      <div class="results-bar">
+        <p id="compteur" class="meta" aria-live="polite">Chargement…</p>
+        <button type="button" id="reset" class="link-btn" hidden>Réinitialiser les filtres</button>
+      </div>
+
+      <ul id="grille" class="grid" aria-busy="true">
+        <li class="skeleton" aria-hidden="true"></li>
+        <li class="skeleton" aria-hidden="true"></li>
+        <li class="skeleton" aria-hidden="true"></li>
+        <li class="skeleton" aria-hidden="true"></li>
+        <li class="skeleton" aria-hidden="true"></li>
+        <li class="skeleton" aria-hidden="true"></li>
+      </ul>
+
+      <div id="vide" class="state" hidden>
+        <p>Aucun projet pour ces filtres.</p>
+        <button type="button" class="btn" data-reset>Réinitialiser les filtres</button>
+      </div>
+
+      <div id="erreur" class="state error" role="alert" hidden>
+        <p><strong>Les projets n'ont pas pu être chargés.</strong><br>Vérifie ta connexion, puis réessaie. Si le problème continue, le fichier data/projets.json contient peut-être une erreur.</p>
+        <button type="button" class="btn" id="reessayer">Réessayer</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Eracom · Classe ID432 · Dév Interface 4 CMS</p>
+      <ul>
+        <li><a href="mentions-legales.html">Mentions légales et confidentialité</a></li>
+        <li><a href="https://github.com/eracom-id432/portfolio-factory">Code sur GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "allavena-cirisella",
+    "titre": "Portfolio de Cirisella Allavena",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Cirisella Allavena",
+      "classe": "GR450"
+    },
+    "developpeur": {
+      "nom": "Semir Ramic",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/24/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "burkhard-neomie",
+    "titre": "Portfolio de Néomie Burkhard",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Néomie Burkhard",
+      "classe": "GR450"
+    },
+    "developpeur": {
+      "nom": "Laurent Oscar Fridez",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/21/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "grosset-clara",
+    "titre": "Portfolio de Clara Grosset",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Clara Grosset",
+      "classe": "GR450"
+    },
+    "developpeur": {
+      "nom": "Laura Giroud",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/22/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "kuster-angelle",
+    "titre": "Portfolio d’Angelle Kuster",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Angelle Kuster",
+      "classe": "GR450"
+    },
+    "developpeur": {
+      "nom": "Laetitia Dällenbach",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/05/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "ngoy-elie",
+    "titre": "Portfolio d’Elie Ngoy",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Elie Ngoy",
+      "classe": "GR450"
+    },
+    "developpeur": {
+      "nom": "Alicia Ebluï Criblez Roca",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/15/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "beaud-cassandra",
+    "titre": "Portfolio de Cassandra Beaud",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Cassandra Beaud",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Jose Adames",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/12/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "borrini-michael",
+    "titre": "Portfolio de Michaël Borrini",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Michaël Borrini",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Truong An Liêu",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/23/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "charoton-jules",
+    "titre": "Portfolio de Jules Charoton",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Jules Charoton",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Adrian Alberola Campailla",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/13/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "gloor-alice",
+    "titre": "Portfolio d’Alice Gloor",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Alice Gloor",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Mathias Udriot",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/25/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "indermuhle-loane",
+    "titre": "Portfolio de Loane Indermühle",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Loane Indermühle",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Arthur Aubert",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/14/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "leite-claudia",
+    "titre": "Portfolio de Cláudia Leite",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Cláudia Leite",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Harith Ekneligoda",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/19/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "lennert-sarah",
+    "titre": "Portfolio de Sarah Lennert",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Sarah Lennert",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Alexandre Uroz",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/26/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "morel-noelie",
+    "titre": "Portfolio de Noélie Morel",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Noélie Morel",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Arthur Décoppet",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/16/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "pacios-alexandra",
+    "titre": "Portfolio d’Alexandra Pacios",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Alexandra Pacios",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Anthony Droz-dit-Busset",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/18/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  },
+  {
+    "id": "paliienko-kateryna",
+    "titre": "Portfolio de Kateryna Paliienko",
+    "annee": 2026,
+    "style": "",
+    "designer": {
+      "nom": "Kateryna Paliienko",
+      "classe": "GR451"
+    },
+    "developpeur": {
+      "nom": "Mila Francioso",
+      "classe": "ID432"
+    },
+    "site": "https://eracom-pedagogique.ch/ID/wp/20/",
+    "telechargement": "",
+    "cover": "",
+    "description": ""
+  }
+]
